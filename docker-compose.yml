@@ -1,0 +1,16 @@
+# Subida local/produção simples:  GNN_API_KEYS=minha-chave docker compose up --build
+services:
+  api:
+    build: .
+    image: gnn-arquitetura:latest
+    ports: ["8000:8000"]
+    environment:
+      GNN_API_KEYS: ${GNN_API_KEYS:-}      # vazio = sem autenticação (só desenvolvimento)
+      GNN_RATE_LIMIT: ${GNN_RATE_LIMIT:-60}  # requisições/min por cliente
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 1g
+    pids_limit: 256
+    restart: unless-stopped
