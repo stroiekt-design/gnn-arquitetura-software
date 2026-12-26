@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1072 282" font-family="sans-serif" font-size="10">
+<rect width="1072" height="282" fill="white"/>
+<rect x="46" y="34" width="190" height="170" fill="none" stroke="#bbb"/>
+<text x="141.0" y="24" text-anchor="middle" font-size="11">sklearn (homofilia 0.32)</text>
+<line x1="46" x2="236" y1="204.0" y2="204.0" stroke="#eee"/>
+<text x="42" y="207.0" text-anchor="end">0.00</text>
+<line x1="46" x2="236" y1="161.5" y2="161.5" stroke="#eee"/>
+<text x="42" y="164.5" text-anchor="end">0.25</text>
+<line x1="46" x2="236" y1="119.0" y2="119.0" stroke="#eee"/>
+<text x="42" y="122.0" text-anchor="end">0.50</text>
+<line x1="46" x2="236" y1="76.5" y2="76.5" stroke="#eee"/>
+<text x="42" y="79.5" text-anchor="end">0.75</text>
+<line x1="46" x2="236" y1="34.0" y2="34.0" stroke="#eee"/>
+<text x="42" y="37.0" text-anchor="end">1.00</text>
+<text x="54.0" y="216" text-anchor="middle">5</text>
+<text x="78.9" y="216" text-anchor="middle">10</text>
+<text x="128.6" y="216" text-anchor="middle">20</text>
+<text x="228.0" y="216" text-anchor="middle">40</text>
+<polyline points="54.0,127.4 78.9,107.6 128.6,87.6 228.0,73.6" fill="none" stroke="#7f7f7f" stroke-width="1.8"/>
+<polyline points="54.0,105.4 78.9,99.3 128.6,85.0 228.0,79.0" fill="none" stroke="#2ca02c" stroke-width="1.8"/>
+<polyline points="54.0,109.2 78.9,87.8 128.6,72.9 228.0,65.4" fill="none" stroke="#d62728" stroke-width="1.8"/>
+<polyline points="54.0,161.7 78.9,157.6 128.6,154.9 228.0,146.7" fill="none" stroke="#ff7f0e" stroke-width="1.8" stroke-dasharray="4 3"/>
+<polyline points="54.0,131.6 78.9,136.7 128.6,135.5 228.0,137.1" fill="none" stroke="#1f77b4" stroke-width="1.8"/>
+<rect x="250" y="34" width="190" height="170" fill="none" stroke="#bbb"/>
+<text x="345.0" y="24" text-anchor="middle" font-size="11">pandas (homofilia 0.61)</text>
+<line x1="250" x2="440" y1="204.0" y2="204.0" stroke="#eee"/>
+<line x1="250" x2="440" y1="161.5" y2="161.5" stroke="#eee"/>
+<line x1="250" x2="440" y1="119.0" y2="119.0" stroke="#eee"/>
+<line x1="250" x2="440" y1="76.5" y2="76.5" stroke="#eee"/>
+<line x1="250" x2="440" y1="34.0" y2="34.0" stroke="#eee"/>
+<text x="258.0" y="216" text-anchor="middle">5</text>
+<text x="282.9" y="216" text-anchor="middle">10</text>
+<text x="332.6" y="216" text-anchor="middle">20</text>
+<text x="432.0" y="216" text-anchor="middle">40</text>
+<polyline points="258.0,84.7 282.9,80.3 332.6,72.7 432.0,69.0" fill="none" stroke="#7f7f7f" stroke-width="1.8"/>
+<polyline points="258.0,69.4 282.9,70.8 332.6,67.4 432.0,66.4" fill="none" stroke="#2ca02c" stroke-width="1.8"/>
+<polyline points="258.0,66.6 282.9,64.6 332.6,58.6 432.0,54.4" fill="none" stroke="#d62728" stroke-width="1.8"/>
+<polyline points="258.0,93.1 282.9,92.5 332.6,92.1 432.0,90.5" fill="none" stroke="#ff7f0e" stroke-width="1.8" stroke-dasharray="4 3"/>
+<polyline points="258.0,95.2 282.9,96.8 332.6,96.4 432.0,96.2" fill="none" stroke="#1f77b4" stroke-width="1.8"/>
+<rect x="454" y="34" width="190" height="170" fill="none" stroke="#bbb"/>
+<text x="549.0" y="24" text-anchor="middle" font-size="11">networkx (homofilia 0.71)</text>
+<line x1="454" x2="644" y1="204.0" y2="204.0" stroke="#eee"/>
+<line x1="454" x2="644" y1="161.5" y2="161.5" stroke="#eee"/>
+<line x1="454" x2="644" y1="119.0" y2="119.0" stroke="#eee"/>
+<line x1="454" x2="644" y1="76.5" y2="76.5" stroke="#eee"/>
+<line x1="454" x2="644" y1="34.0" y2="34.0" stroke="#eee"/>
+<text x="462.0" y="216" text-anchor="middle">5</text>
+<text x="486.9" y="216" text-anchor="middle">10</text>
+<text x="536.6" y="216" text-anchor="middle">20</text>
+<text x="636.0" y="216" text-anchor="middle">40</text>
+<polyline points="462.0,70.2 486.9,69.0 536.6,63.5 636.0,61.0" fill="none" stroke="#7f7f7f" stroke-width="1.8"/>
+<polyline points="462.0,54.6 486.9,59.5 536.6,55.4 636.0,57.5" fill="none" stroke="#2ca02c" stroke-width="1.8"/>
+<polyline points="462.0,47.0 486.9,45.0 536.6,42.2 636.0,41.0" fill="none" stroke="#d62728" stroke-width="1.8"/>
+<polyline points="462.0,82.5 486.9,81.8 536.6,83.1 636.0,84.5" fill="none" stroke="#ff7f0e" stroke-width="1.8" stroke-dasharray="4 3"/>
+<polyline points="462.0,74.6 486.9,77.4 536.6,77.7 636.0,78.4" fill="none" stroke="#1f77b4" stroke-width="1.8"/>
+<rect x="658" y="34" width="190" height="170" fill="none" stroke="#bbb"/>
+<text x="753.0" y="24" text-anchor="middle" font-size="11">scipy (homofilia 0.63)</text>
+<line x1="658" x2="848" y1="204.0" y2="204.0" stroke="#eee"/>
+<line x1="658" x2="848" y1="161.5" y2="161.5" stroke="#eee"/>
+<line x1="658" x2="848" y1="119.0" y2="119.0" stroke="#eee"/>
+<line x1="658" x2="848" y1="76.5" y2="76.5" stroke="#eee"/>
+<line x1="658" x2="848" y1="34.0" y2="34.0" stroke="#eee"/>
+<text x="666.0" y="216" text-anchor="middle">5</text>
+<text x="690.9" y="216" text-anchor="middle">10</text>
+<text x="740.6" y="216" text-anchor="middle">20</text>
+<text x="840.0" y="216" text-anchor="middle">40</text>
+<polyline points="666.0,136.5 690.9,112.0 740.6,98.8 840.0,88.5" fill="none" stroke="#7f7f7f" stroke-width="1.8"/>
+<polyline points="666.0,97.0 690.9,84.0 740.6,72.1 840.0,66.5" fill="none" stroke="#2ca02c" stroke-width="1.8"/>
+<polyline points="666.0,93.5 690.9,67.5 740.6,52.9 840.0,46.0" fill="none" stroke="#d62728" stroke-width="1.8"/>
+<polyline points="666.0,172.5 690.9,165.8 740.6,161.1 840.0,155.3" fill="none" stroke="#ff7f0e" stroke-width="1.8" stroke-dasharray="4 3"/>
+<polyline points="666.0,94.0 690.9,77.4 740.6,68.0 840.0,59.8" fill="none" stroke="#1f77b4" stroke-width="1.8"/>
+<rect x="862" y="34" width="190" height="170" fill="none" stroke="#bbb"/>
+<text x="957.0" y="24" text-anchor="middle" font-size="11">numpy (homofilia 0.66)</text>
+<line x1="862" x2="1052" y1="204.0" y2="204.0" stroke="#eee"/>
+<line x1="862" x2="1052" y1="161.5" y2="161.5" stroke="#eee"/>
+<line x1="862" x2="1052" y1="119.0" y2="119.0" stroke="#eee"/>
+<line x1="862" x2="1052" y1="76.5" y2="76.5" stroke="#eee"/>
+<line x1="862" x2="1052" y1="34.0" y2="34.0" stroke="#eee"/>
+<text x="870.0" y="216" text-anchor="middle">5</text>
+<text x="894.9" y="216" text-anchor="middle">10</text>
+<text x="944.6" y="216" text-anchor="middle">20</text>
+<text x="1044.0" y="216" text-anchor="middle">40</text>
+<polyline points="870.0,111.4 894.9,100.6 944.6,91.6 1044.0,83.8" fill="none" stroke="#7f7f7f" stroke-width="1.8"/>
+<polyline points="870.0,70.9 894.9,58.5 944.6,48.8 1044.0,43.3" fill="none" stroke="#2ca02c" stroke-width="1.8"/>
+<polyline points="870.0,64.4 894.9,56.1 944.6,51.0 1044.0,42.7" fill="none" stroke="#d62728" stroke-width="1.8"/>
+<polyline points="870.0,157.2 894.9,156.1 944.6,151.8 1044.0,150.3" fill="none" stroke="#ff7f0e" stroke-width="1.8" stroke-dasharray="4 3"/>
+<polyline points="870.0,76.7 894.9,70.5 944.6,66.6 1044.0,59.2" fill="none" stroke="#1f77b4" stroke-width="1.8"/>
+<text x="559.0" y="232" text-anchor="middle">% de módulos rotulados no treino</text>
+<text transform="translate(12 119.0) rotate(-90)" text-anchor="middle">Acurácia no teste (média das divisões)</text>
+<line x1="46" x2="64" y1="254" y2="254" stroke="#7f7f7f" stroke-width="2"/>
+<text x="68" y="258">MLP</text>
+<line x1="102.6" x2="120.6" y1="254" y2="254" stroke="#2ca02c" stroke-width="2"/>
+<text x="124.6" y="258">SGC</text>
+<line x1="159.2" x2="177.2" y1="254" y2="254" stroke="#d62728" stroke-width="2"/>
+<text x="181.2" y="258">GCN</text>
+<line x1="215.79999999999998" x2="233.79999999999998" y1="254" y2="254" stroke="#ff7f0e" stroke-width="2"/>
+<text x="237.79999999999998" y="258">GCN, arestas embaralhadas</text>
+<line x1="408.79999999999995" x2="426.79999999999995" y1="254" y2="254" stroke="#1f77b4" stroke-width="2"/>
+<text x="430.79999999999995" y="258">Label spreading</text>
+</svg>

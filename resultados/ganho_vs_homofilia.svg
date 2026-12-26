@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="sans-serif" font-size="10">
+<rect width="480" height="300" fill="white"/>
+<rect x="52" y="16" width="318" height="236" fill="none" stroke="#bbb"/>
+<line x1="52" x2="370" y1="252.0" y2="252.0" stroke="#eee"/>
+<text x="48" y="255.0" text-anchor="end">0</text>
+<line x1="52" x2="370" y1="213.4" y2="213.4" stroke="#eee"/>
+<text x="48" y="216.4" text-anchor="end">5</text>
+<line x1="52" x2="370" y1="174.9" y2="174.9" stroke="#eee"/>
+<text x="48" y="177.9" text-anchor="end">10</text>
+<line x1="52" x2="370" y1="136.3" y2="136.3" stroke="#eee"/>
+<text x="48" y="139.3" text-anchor="end">15</text>
+<line x1="52" x2="370" y1="97.8" y2="97.8" stroke="#eee"/>
+<text x="48" y="100.8" text-anchor="end">20</text>
+<line x1="52" x2="370" y1="59.2" y2="59.2" stroke="#eee"/>
+<text x="48" y="62.2" text-anchor="end">25</text>
+<line x1="52" x2="370" y1="20.6" y2="20.6" stroke="#eee"/>
+<text x="48" y="23.6" text-anchor="end">30</text>
+<text x="73.3" y="264" text-anchor="middle">0.3</text>
+<text x="137.7" y="264" text-anchor="middle">0.4</text>
+<text x="202.1" y="264" text-anchor="middle">0.5</text>
+<text x="266.4" y="264" text-anchor="middle">0.6</text>
+<text x="330.8" y="264" text-anchor="middle">0.7</text>
+<circle cx="84.2" cy="169.4" r="4" fill="#1f77b4" fill-opacity="0.6"/>
+<circle cx="84.2" cy="162.2" r="4" fill="#1f77b4" fill-opacity="0.6"/>
+<circle cx="84.2" cy="185.3" r="4" fill="#1f77b4" fill-opacity="0.6"/>
+<circle cx="84.2" cy="215.1" r="4" fill="#1f77b4" fill-opacity="0.6"/>
+<circle cx="386" cy="30" r="4" fill="#1f77b4"/>
+<text x="394" y="34">sklearn</text>
+<circle cx="270.9" cy="169.8" r="4" fill="#ff7f0e" fill-opacity="0.6"/>
+<circle cx="270.9" cy="180.7" r="4" fill="#ff7f0e" fill-opacity="0.6"/>
+<circle cx="270.9" cy="188.0" r="4" fill="#ff7f0e" fill-opacity="0.6"/>
+<circle cx="270.9" cy="185.8" r="4" fill="#ff7f0e" fill-opacity="0.6"/>
+<circle cx="386" cy="46" r="4" fill="#ff7f0e"/>
+<text x="394" y="50">pandas</text>
+<circle cx="337.8" cy="146.8" r="4" fill="#2ca02c" fill-opacity="0.6"/>
+<circle cx="337.8" cy="143.0" r="4" fill="#2ca02c" fill-opacity="0.6"/>
+<circle cx="337.8" cy="155.2" r="4" fill="#2ca02c" fill-opacity="0.6"/>
+<circle cx="337.8" cy="160.9" r="4" fill="#2ca02c" fill-opacity="0.6"/>
+<circle cx="386" cy="62" r="4" fill="#2ca02c"/>
+<text x="394" y="66">networkx</text>
+<circle cx="288.5" cy="57.2" r="4" fill="#d62728" fill-opacity="0.6"/>
+<circle cx="288.5" cy="50.1" r="4" fill="#d62728" fill-opacity="0.6"/>
+<circle cx="288.5" cy="43.5" r="4" fill="#d62728" fill-opacity="0.6"/>
+<circle cx="288.5" cy="59.2" r="4" fill="#d62728" fill-opacity="0.6"/>
+<circle cx="386" cy="78" r="4" fill="#d62728"/>
+<text x="394" y="82">scipy</text>
+<circle cx="305.1" cy="39.1" r="4" fill="#9467bd" fill-opacity="0.6"/>
+<circle cx="305.1" cy="49.9" r="4" fill="#9467bd" fill-opacity="0.6"/>
+<circle cx="305.1" cy="67.7" r="4" fill="#9467bd" fill-opacity="0.6"/>
+<circle cx="305.1" cy="65.4" r="4" fill="#9467bd" fill-opacity="0.6"/>
+<circle cx="386" cy="94" r="4" fill="#9467bd"/>
+<text x="394" y="98">numpy</text>
+<text x="211.0" y="288" text-anchor="middle">Homofilia de arestas do grafo</text>
+<text transform="translate(12 134.0) rotate(-90)" text-anchor="middle">Ganho da GCN sobre o MLP (pontos percentuais)</text>
+</svg>
