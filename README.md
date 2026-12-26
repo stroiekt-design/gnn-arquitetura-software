@@ -2,13 +2,28 @@
 
 [![CI](https://github.com/stroiekt-design/gnn-arquitetura-software/actions/workflows/ci.yml/badge.svg)](https://github.com/stroiekt-design/gnn-arquitetura-software/actions)
 
+## ⚡ Em 30 segundos
+
+- **Pergunta:** o grafo de dependências de um código ajuda a descobrir a que subsistema cada módulo pertence?
+- **Resposta honesta: ajuda um pouco.** Com um rótulo independente das pastas (comunidades de co-mudança no histórico git, 7 bibliotecas), a GCN **com a informação de pastas** supera a regra de "olhar a pasta" em **+3,9 pontos percentuais** (IC 95% +1,2 a +6,7). A GCN sozinha **não** supera a regra de forma confiável (tabela na seção "Meta-análise em 7 bibliotecas").
+- **Por que isso importa:** meu estudo inicial usava a pasta como rótulo, e uma regra de pasta acertava 100%, ou seja, a tarefa era circular. Detectei isso, refiz o estudo e deixei os dois resultados no repositório.
+- **Limite:** rótulos de co-mudança são ruidosos (acurácia 30–79%), as 7 bibliotecas são todas de ciência de dados em Python, o trabalho não foi revisado por pares e o baseline com Claude não foi executado (sem chave de API).
+- **Rodar:** `pip install -e ".[dev]" && pytest && python experimentos/run_all.py --seeds 3 --libs networkx`
+- **O que o projeto demonstra:** GCN em NumPy com retropropagação verificada por diferenças finitas, controles experimentais, bootstrap, meta-análise, CLI de deriva para CI, API e Docker.
+
 Estudo empírico e replicável: **o grafo de dependências ajuda a prever a que subsistema cada módulo pertence?** Usamos o código real de cinco bibliotecas Python (scikit-learn, pandas, networkx, scipy, numpy), uma **rede neural de grafos (GCN) escrita em NumPy** com retropropagação à mão e um protocolo experimental com controles, várias divisões aleatórias e intervalos de confiança.
 
 📄 **Relatório completo:** [`docs/RELATORIO.md`](docs/RELATORIO.md) · 📊 **Tabelas:** [`resultados/RESULTADOS.md`](resultados/RESULTADOS.md)
 
-![Curvas por taxa de rótulos](resultados/curvas_taxa_de_rotulos.svg)
+## ⚠️ Ressalva metodológica e estudo complementar
 
-## Resultados principais
+Nas tabelas do estudo original (mais abaixo), o rótulo é o subpacote de 1º nível, derivado do caminho: uma **regra de diretório acerta 100%** (`resultados/regra_diretorio_tarefa_original.json`), então esses números medem a reconstrução de pastas sem ver o caminho. O relatório (seção 4.1) repete o estudo com **rótulo independente do caminho (comunidades de co-mudança no histórico git)**: ali a regra de diretório deixa de ser trivial e o ganho da GCN sobre ela é **modesto e heterogêneo** (scikit-learn +7 a +12 pp; scipy −3,4 pp com 10% de rótulos; pandas sem diferença). Tabelas: [`resultados/RESULTADOS_COCHANGE.md`](resultados/RESULTADOS_COCHANGE.md). Motivação: Jabeen et al., arXiv 2610.41628 (2026). Registro de pesquisa: [`docs/research_log.md`](docs/research_log.md).
+
+**Atualização (diagnóstico do gargalo):** a GCN passou a poder usar a pasta do módulo (*GCN + pastas* e *GCN × prior de diretório*, `docs/RELATORIO.md` §4.2). Contra a regra de diretório nos rótulos de co-mudança, o ganho é de +0,4 a +12 p.p. em 14 das 15 células de 5 bibliotecas (a outra é −1,3 p.p., não significativa), e significativo (IC 95% exclui 0) em 11 delas, sem nenhuma célula significativamente negativa; as acurácias absolutas ficam em 30–79% porque os rótulos são ruidosos.
+
+## Estudo original (rótulo = pasta, tarefa circular: ver ressalva acima)
+
+![Curvas por taxa de rótulos](resultados/curvas_taxa_de_rotulos.svg)
 
 20 divisões estratificadas por biblioteca e taxa de rótulos (5% a 40%); acurácia no teste, IC 95% por bootstrap sobre as divisões.
 
@@ -24,12 +39,6 @@ Estudo empírico e replicável: **o grafo de dependências ajuda a prever a que 
 | networkx 3.7 | 288 | 0,71 | 0,841 | **0,959** | 0,703 |
 | scipy 1.18.1 | 601 | 0,63 | 0,680 | **0,930** | 0,286 |
 | numpy 2.5.3 | 167 | 0,66 | 0,707 | **0,949** | 0,316 |
-
-## ⚠️ Ressalva metodológica e estudo complementar
-
-Nas tabelas acima, o rótulo é o subpacote de 1º nível, derivado do caminho: uma **regra de diretório acerta 100%** (`resultados/regra_diretorio_tarefa_original.json`), então esses números medem a reconstrução de pastas sem ver o caminho. O relatório (seção 4.1) repete o estudo com **rótulo independente do caminho (comunidades de co-mudança no histórico git)**: ali a regra de diretório deixa de ser trivial e o ganho da GCN sobre ela é **modesto e heterogêneo** (scikit-learn +7 a +12 pp; scipy −3,4 pp com 10% de rótulos; pandas sem diferença). Tabelas: [`resultados/RESULTADOS_COCHANGE.md`](resultados/RESULTADOS_COCHANGE.md). Motivação: Jabeen et al., arXiv 2610.41628 (2026). Registro de pesquisa: [`docs/research_log.md`](docs/research_log.md).
-
-**Atualização (diagnóstico do gargalo):** a GCN passou a poder usar a pasta do módulo (*GCN + pastas* e *GCN × prior de diretório*, `docs/RELATORIO.md` §4.2). Contra a regra de diretório nos rótulos de co-mudança, o ganho é de +0,4 a +12 p.p. em 14 das 15 células de 5 bibliotecas (a outra é −1,3 p.p., não significativa), e significativo (IC 95% exclui 0) em 11 delas, sem nenhuma célula significativamente negativa; as acurácias absolutas ficam em 30–79% porque os rótulos são ruidosos.
 
 ## Como funciona
 
