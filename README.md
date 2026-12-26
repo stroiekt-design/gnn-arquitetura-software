@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/stroiekt-design/gnn-arquitetura-software/actions/workflows/ci.yml/badge.svg)](https://github.com/stroiekt-design/gnn-arquitetura-software/actions)
 
+> **Estudo de pesquisa, arquivado como referência.** Este repositório registra uma investigação (e a correção de uma tarefa circular que eu mesmo encontrei). Não é um produto e não recebe novas funcionalidades. Os projetos aplicados do portfólio são o [rag-cambio](https://github.com/stroiekt-design/rag-cambio), o [agente-analista-dados](https://github.com/stroiekt-design/agente-analista-dados) e o [llmeval-cambio](https://github.com/stroiekt-design/llmeval-cambio).
+
 ## ⚡ Em 30 segundos
 
 - **Pergunta:** o grafo de dependências de um código ajuda a descobrir a que subsistema cada módulo pertence?
