@@ -1,0 +1,14 @@
+{
+ "lib": "networkx",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "n": 276,
+ "acc": 0.2391304347826087,
+ "ic95_normal": [
+  0.18880656111924676,
+  0.28945430844597064
+ ],
+ "sem_resposta_valida": 1,
+ "maioria": 0.7246376811594203,
+ "s_por_modulo": 1.5735054499861123,
+ "classes": 6
+}

@@ -1,0 +1,68 @@
+{
+ "gcn_menos_regra_diretorio": {
+  "k": 7,
+  "por_lib": {
+   "networkx": 0.039,
+   "sklearn": 0.099,
+   "pandas": 0.016,
+   "scipy": -0.001,
+   "numpy": 0.029,
+   "sympy": 0.045,
+   "statsmodels": -0.029
+  },
+  "re": 0.026,
+  "ic_dl": [
+   0.002,
+   0.05
+  ],
+  "ic_hk": [
+   -0.008,
+   0.06
+  ],
+  "tau": 0.027
+ },
+ "gcn_dir_menos_regra_diretorio": {
+  "k": 7,
+  "por_lib": {
+   "networkx": 0.039,
+   "sklearn": 0.097,
+   "pandas": 0.036,
+   "scipy": 0.021,
+   "numpy": 0.03,
+   "sympy": 0.059,
+   "statsmodels": -0.003
+  },
+  "re": 0.039,
+  "ic_dl": [
+   0.019,
+   0.06
+  ],
+  "ic_hk": [
+   0.012,
+   0.067
+  ],
+  "tau": 0.023
+ },
+ "ensemble_dir_menos_regra_diretorio": {
+  "k": 7,
+  "por_lib": {
+   "networkx": 0.041,
+   "sklearn": 0.1,
+   "pandas": 0.018,
+   "scipy": 0.014,
+   "numpy": 0.037,
+   "sympy": 0.05,
+   "statsmodels": -0.02
+  },
+  "re": 0.032,
+  "ic_dl": [
+   0.012,
+   0.053
+  ],
+  "ic_hk": [
+   0.002,
+   0.063
+  ],
+  "tau": 0.023
+ }
+}
